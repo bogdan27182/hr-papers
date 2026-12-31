@@ -7,8 +7,8 @@ public import Mathlib
 /-!
 # The parameter sequences for which the Halpern iteration converges in Hilbert spaces
 
-This is the statement file of record. It imports only Mathlib. Every advertised theorem appears below
-with `sorry`; `HilbertSolution.lean` proves the same statements, and Comparator checks that the two agree.
+This file states the results and imports only Mathlib. The theorems are proved in `HilbertSolution.lean`, and Comparator
+checks that the statements agree.
 
 ## The problem
 
@@ -41,7 +41,7 @@ its values outside `C` play no role. For a sequence of nonnegative numbers, `¬ 
 `∑ λ_n = ∞`. All indices start at `0`.
 
 Theorem numbers refer to B. Dumitru, *The parameter sequences for which the Halpern iteration converges
-in Hilbert spaces* (unpublished manuscript). Part (ii) of Corollary 4.4 there, on random signs, is not formalized.
+in Hilbert spaces*. Part (ii) of Corollary 4.4 there, on random signs, is not formalized.
 -/
 
 open Filter Topology Finset

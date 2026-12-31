@@ -7,8 +7,7 @@ public import Mathlib
 /-!
 # Definitions for the parameter sequences of the Halpern iteration
 
-These are the definitions used in `HilbertChallenge.lean`, copied verbatim. Comparator checks that the two copies are
-the same constants.
+The definitions used in `HilbertChallenge.lean`.
 -/
 
 open Filter Topology Finset

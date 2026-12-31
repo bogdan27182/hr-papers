@@ -7,8 +7,7 @@ public import Mathlib
 /-!
 # Definitions for Reich's problem on the Halpern iteration
 
-These are the definitions used in `ReichChallenge.lean`, copied verbatim. Comparator checks that the two copies are
-the same constants.
+The definitions used in `ReichChallenge.lean`.
 -/
 
 open Filter Topology

@@ -5,11 +5,7 @@ public import ReichHalpern
 public section
 
 /-!
-# Proofs of the advertised statements
-
-Each theorem below has exactly the statement of its namesake in `ReichChallenge.lean` and is proved from the
-development in `ReichHalpern/`. The definitions used by the statements are in `ReichHalpern/Defs.lean`, a verbatim copy of
-those in `ReichChallenge.lean`.
+# Proofs of the statements in `ReichChallenge.lean`
 -/
 
 open Filter Topology

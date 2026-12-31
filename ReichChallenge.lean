@@ -7,8 +7,8 @@ public import Mathlib
 /-!
 # A negative answer to a problem of Reich on the Halpern iteration
 
-This is the statement file of record. It imports only Mathlib. Every advertised theorem appears below
-with `sorry`; `ReichSolution.lean` proves the same statements, and Comparator checks that the two agree.
+This file states the results and imports only Mathlib. The theorems are proved in `ReichSolution.lean`, and Comparator
+checks that the statements agree.
 
 ## The problem
 
@@ -43,8 +43,7 @@ its values outside `C` play no role. In the counterexamples `T` is even nonexpan
 Halpern iteration is a sequence satisfying the recursion `IsHalpern`; for given `x 0` there is exactly one.
 Completeness of the space is assumed only where it is written.
 
-Theorem numbers refer to B. Dumitru, *A negative answer to a problem of Reich on the Halpern iteration*
-(unpublished manuscript).
+Theorem numbers refer to B. Dumitru, *A negative answer to a problem of Reich on the Halpern iteration*.
 -/
 
 open Filter Topology

@@ -5,11 +5,7 @@ public import HalpernHilbert
 public section
 
 /-!
-# Proofs of the advertised statements
-
-Each theorem below has exactly the statement of its namesake in `HilbertChallenge.lean` and is proved from the
-development in `HalpernHilbert/`. The definitions used by the statements are in `HalpernHilbert/Defs.lean`, a verbatim copy of
-those in `HilbertChallenge.lean`.
+# Proofs of the statements in `HilbertChallenge.lean`
 -/
 
 open Filter Topology Finset

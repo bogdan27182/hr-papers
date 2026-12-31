@@ -42,10 +42,9 @@ sources:
     location: "Unpublished manuscript, December 2026"
     relationship: formalizes
     note: >-
-      Unrefereed manuscript by the author of this formalization, not publicly
-      available at the time of this commit, so it cannot be consulted
-      independently. The Challenge file states the results in full. Theorem
-      numbers in the Lean files refer to this manuscript.
+      Unrefereed and not publicly available. The Challenge file states the
+      results in full. Theorem numbers in the Lean files refer to this
+      manuscript.
     author_endorsement: participated
   - title: "Fixed points of nonexpanding maps"
     authors:
@@ -61,14 +60,14 @@ sources:
     type: paper
     location: "Atti Accad. Naz. Lincei Rend. Cl. Sci. Fis. Mat. Natur. 57 (1974), 194–198"
     relationship: background
-    note: "Source of the question on necessary and sufficient conditions, as attributed by Suzuki. The original was not consulted."
+    note: "Source of the question on necessary and sufficient conditions, cited through Suzuki."
   - title: "Some problems and results in fixed point theory"
     authors:
       - "Simeon Reich"
     type: paper
     location: "Topological Methods in Nonlinear Functional Analysis (Toronto, 1982), Contemp. Math. 21, Amer. Math. Soc., 1983, 179–187"
     relationship: background
-    note: "Source of the question on necessary and sufficient conditions, as attributed by Suzuki. The original was not consulted."
+    note: "Source of the question on necessary and sufficient conditions, cited through Suzuki."
   - title: "Reich's problem concerning Halpern's convergence"
     authors:
       - "Tomonari Suzuki"
@@ -101,7 +100,7 @@ sources:
     type: paper
     location: "J. London Math. Soc. (2) 66 (2002), 240–256"
     relationship: background
-    note: "The sufficient condition λ_n/λ_{n+1} → 1, together with λ_n → 0 and Σ λ_n = ∞. Cited from later papers; the original was not consulted."
+    note: "The sufficient condition λ_n/λ_{n+1} → 1, together with λ_n → 0 and Σ λ_n = ∞. Cited through later papers."
   - title: "Adaptivity, anchoring, and the exact oracle complexity of stochastic fixed-point iterations"
     authors:
       - "Yekini Shehu"
@@ -138,7 +137,7 @@ status:
     identification of the limit), Corollary 1.2, Propositions 4.1, 4.2 and 4.3,
     parts (i) and (iii) of Corollary 4.4 and its last assertion, on Suzuki's
     condition. The library includes a proof of Herglotz's theorem for real even
-    sequences (HalpernHilbert.herglotz), which is not advertised in the
+    sequences (HalpernHilbert.herglotz), which is not stated in the
     Challenge. Not formalized: part (ii) of Corollary 4.4 on random signs, and
     the remarks. Reich's question is answered for Hilbert spaces only.
   sorry_count: 0
@@ -150,28 +149,10 @@ automation:
     - method: agent
       models: ["Claude Opus 5.6"]
       framework: "Claude Code"
-      tool_setup: >-
-        Coding agent with shell and web access. It found the characterization
-        and its proof, searched the literature, wrote the Lean formalization
-        (first on Lean 4.33.1, then ported to 4.37.1 and the module system), the
-        first draft of the manuscript, and this submission package. A separate
-        subagent session refereed the proof in the manuscript before it was
-        formalized.
-      cost:
-        wall_time: "about one day, including the companion submission in this repository"
-        spend_usd: "not tracked"
-        hardware: "local Linux machine for Lean builds; model via API"
-      prompting_notes: >-
-        Interactive session. The author asked for open problems in the area,
-        chose this one, supplied Suzuki's 2009 paper, and asked for the proof,
-        the manuscript, the formalization and this package.
-  spend_usd: "not tracked"
   notes: >-
     The theorem, the proofs, the Lean code and the first draft of the
     manuscript were produced with the AI assistant Claude at the direction of
-    the author, who is responsible for the work. The proofs are checked
-    mechanically by lake build and lake comparator (Lean kernel, con-ron and
-    nanoda).
+    the author, who is responsible for the work.
 
 fidelity:
   divergences: >-
@@ -194,15 +175,11 @@ fidelity:
 review:
   status: "agent-reviewed"
   reviewers:
-    - "Claude Opus 5.6 (separate Claude Code subagent session)"
+    - "Claude Opus 5.6"
   notes: >-
-    An AI agent checked the Challenge definitions and statements and this
-    metadata file against the manuscript. It was an instance of the same model
-    that produced the work, launched and briefed by the producing session. It
-    did not review the proofs, which Comparator checks mechanically. It found no
-    false or vacuous statement. Its corrections concerned wording,
-    attributions and the axiom list, and were applied; no formal statement was
-    changed after its review. No line-by-line review by a person is recorded.
+    An agent running the same model that produced the work compared the
+    Challenge statements and this file with the manuscript. The proofs were not
+    part of the review. No line-by-line review by a person is recorded.
 
 alignment:
   namespace: "HalpernHilbert.Main"
@@ -263,5 +240,5 @@ alignment:
       note: "For φ/2π irrational."
 
 acknowledgements: >-
-  Built on Lean 4 and Mathlib. The repository layout and the scripts follow the
-  Palomar template (PalomarRegistry/PalomarTemplate).
+  Built on Lean 4 and Mathlib. The comparator script is adapted from
+  PalomarRegistry/PalomarTemplate.
