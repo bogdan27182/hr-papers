@@ -1,0 +1,267 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "The parameter sequences for which the Halpern iteration converges in Hilbert spaces"
+  description: >-
+    The Halpern iteration of a nonexpansive self-map T of a closed convex subset
+    of a Hilbert space is x_{n+1} = λ_n u + (1 - λ_n) T x_n. A sequence (λ_n) is
+    called acceptable if x_n converges in norm to a fixed point of T for every
+    such T with a fixed point, every anchor u and every starting point. The
+    conditions λ_n → 0 and Σ λ_n = ∞ are known to be necessary, going back to
+    Halpern (1967), and S. Reich asked for the necessary and sufficient
+    conditions. This formalization proves a
+    characterization in Hilbert spaces. Let
+    S_n(θ) = (1 - λ_n) S_{n-1}(θ) + λ_n exp(-i n θ) with S_{-1} = 0. In a real
+    Hilbert space of dimension at least two, a sequence in [0, 1] that is not
+    identically zero is acceptable if and only if S_n(θ) → 0 for every θ in
+    (0, 2π), and then the limit is the fixed point nearest to u. Equivalently, a
+    sequence is acceptable as soon as the iteration converges for the rotations
+    of one plane. On the real line, a sequence in (0, 1) is acceptable if and
+    only if Σ λ_n = ∞ and S_n(π) → 0. The formalization also shows that the
+    condition follows from a sufficient condition of Wittmann, that a necessary
+    condition of Suzuki is the same condition restricted to rational multiples
+    of 2π, and that both implications are strict. The examples are
+    (1 + c t_n)/(n+2) for the Thue–Morse sequence t_n = ±1, which is acceptable,
+    and (1 + c cos nφ)/(n+2), which is not, where 0 < c < 1.
+  authors:
+    - "Bogdan Dumitru"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Bogdan Dumitru"
+
+classification:
+  arxiv: [math.FA]
+  msc2020: ["47H09", "47J26", "47H10", "42A05"]
+
+sources:
+  - title: "The parameter sequences for which the Halpern iteration converges in Hilbert spaces"
+    authors:
+      - "Bogdan Dumitru"
+    type: paper
+    location: "Unpublished manuscript, December 2026"
+    relationship: formalizes
+    note: >-
+      Unrefereed manuscript by the author of this formalization, not publicly
+      available at the time of this commit, so it cannot be consulted
+      independently. The Challenge file states the results in full. Theorem
+      numbers in the Lean files refer to this manuscript.
+    author_endorsement: participated
+  - title: "Fixed points of nonexpanding maps"
+    authors:
+      - "Benjamin Halpern"
+    id: "doi:10.1090/S0002-9904-1967-11864-0"
+    type: paper
+    location: "Bull. Amer. Math. Soc. 73 (1967), 957–961"
+    relationship: background
+    note: "Introduced the iteration and the notion of an acceptable sequence, and proved that λ_n → 0 and ∏ (1 - λ_n) = 0 are necessary; the second condition means Σ λ_n = ∞ if all λ_n < 1. Cited as described by Suzuki."
+  - title: "Some fixed point problems"
+    authors:
+      - "Simeon Reich"
+    type: paper
+    location: "Atti Accad. Naz. Lincei Rend. Cl. Sci. Fis. Mat. Natur. 57 (1974), 194–198"
+    relationship: background
+    note: "Source of the question on necessary and sufficient conditions, as attributed by Suzuki. The original was not consulted."
+  - title: "Some problems and results in fixed point theory"
+    authors:
+      - "Simeon Reich"
+    type: paper
+    location: "Topological Methods in Nonlinear Functional Analysis (Toronto, 1982), Contemp. Math. 21, Amer. Math. Soc., 1983, 179–187"
+    relationship: background
+    note: "Source of the question on necessary and sufficient conditions, as attributed by Suzuki. The original was not consulted."
+  - title: "Reich's problem concerning Halpern's convergence"
+    authors:
+      - "Tomonari Suzuki"
+    id: "doi:10.1007/s00013-009-2945-4"
+    type: paper
+    location: "Arch. Math. (Basel) 92 (2009), 602–613"
+    relationship: background
+    note: "Quotes Reich's question and describes it as open; shows that λ_n → 0 and Σ λ_n = ∞ are not sufficient in Hilbert spaces; proves the necessary condition treated in suzuki_iff_rational; compares the sufficient conditions known at the time."
+  - title: "A Halpern-Lions-Reich-like iterative method for nonexpansive mappings"
+    authors:
+      - "Z. Al-Rumaih"
+      - "S. Chebbi"
+      - "Hong-Kun Xu"
+    type: paper
+    location: "Fixed Point Theory 14 (2013), 289–300"
+    relationship: background
+    note: "Records the question of a necessary and sufficient condition as open."
+  - title: "Approximation of fixed points of nonexpansive mappings"
+    authors:
+      - "Rainer Wittmann"
+    id: "doi:10.1007/BF01190119"
+    type: paper
+    location: "Arch. Math. (Basel) 58 (1992), 486–491"
+    relationship: background
+    note: "Convergence in Hilbert spaces when Σ |λ_{n+1} - λ_n| < ∞, together with λ_n → 0 and Σ λ_n = ∞, and a condition on the weights that is essentially the first condition of known_conditions. Cited as described by Suzuki."
+  - title: "Iterative algorithms for nonlinear operators"
+    authors:
+      - "Hong-Kun Xu"
+    id: "doi:10.1112/S0024610702003332"
+    type: paper
+    location: "J. London Math. Soc. (2) 66 (2002), 240–256"
+    relationship: background
+    note: "The sufficient condition λ_n/λ_{n+1} → 1, together with λ_n → 0 and Σ λ_n = ∞. Cited from later papers; the original was not consulted."
+  - title: "Adaptivity, anchoring, and the exact oracle complexity of stochastic fixed-point iterations"
+    authors:
+      - "Yekini Shehu"
+    id: "arXiv:2610.00295"
+    type: paper
+    location: "https://arxiv.org/abs/2610.00295"
+    relationship: background
+    note: "Contains the formula for the Halpern iteration of a rotation, on which the necessity proof is based, and uses it to compare convergence rates."
+  - title: "Strong asymptotic convergence of evolution equations governed by maximal monotone operators with Tikhonov regularization"
+    authors:
+      - "Roberto Cominetti"
+      - "Juan Peypouquet"
+      - "Sylvain Sorin"
+    id: "doi:10.1016/j.jde.2008.08.007"
+    type: paper
+    location: "J. Differential Equations 245 (2008), 3753–3763"
+    relationship: background
+    note: "Continuous-time analogue: strong convergence for regularization parameters of bounded variation, and a counterexample for unbounded variation."
+
+related_formalizations:
+  - id: "arXiv:2602.17064"
+    relationship: independent
+    note: >-
+      Y. Bai, Y. Li, J. Yu and J. Liang, Formalization of Two Fixed-Point
+      Algorithms in Hilbert Spaces (2026), with code at
+      https://github.com/TTony2019/fixed-point-iterations-in-lean. A Lean 4
+      formalization of convergence of the Krasnosel'skii–Mann and Halpern
+      iterations in real Hilbert spaces. No code is shared. The present work
+      characterizes all parameter sequences of the Halpern iteration.
+
+status:
+  scope: >-
+    Formalized: Theorem 1.1 (dimension at least two, the real line, and the
+    identification of the limit), Corollary 1.2, Propositions 4.1, 4.2 and 4.3,
+    parts (i) and (iii) of Corollary 4.4 and its last assertion, on Suzuki's
+    condition. The library includes a proof of Herglotz's theorem for real even
+    sequences (HalpernHilbert.herglotz), which is not advertised in the
+    Challenge. Not formalized: part (ii) of Corollary 4.4 on random signs, and
+    the remarks. Reich's question is answered for Hilbert spaces only.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: ["Claude Opus 5.6"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Coding agent with shell and web access. It found the characterization
+        and its proof, searched the literature, wrote the Lean formalization
+        (first on Lean 4.33.1, then ported to 4.37.1 and the module system), the
+        first draft of the manuscript, and this submission package. A separate
+        subagent session refereed the proof in the manuscript before it was
+        formalized.
+      cost:
+        wall_time: "about one day, including the companion submission in this repository"
+        spend_usd: "not tracked"
+        hardware: "local Linux machine for Lean builds; model via API"
+      prompting_notes: >-
+        Interactive session. The author asked for open problems in the area,
+        chose this one, supplied Suzuki's 2009 paper, and asked for the proof,
+        the manuscript, the formalization and this package.
+  spend_usd: "not tracked"
+  notes: >-
+    The theorem, the proofs, the Lean code and the first draft of the
+    manuscript were produced with the AI assistant Claude at the direction of
+    the author, who is responsible for the work. The proofs are checked
+    mechanically by lake build and lake comparator (Lean kernel, con-ron and
+    nanoda).
+
+fidelity:
+  divergences: >-
+    (1) The manuscript treats maps T : C → C. In Lean, T is a function on the
+    whole space that maps C into C and is nonexpansive on C. (2) S_n(θ) is
+    defined by its closed form; expSum_recursion proves the recursion. (3) The
+    averages in Proposition 4.3 are taken over the n + 1 indices 0, …, n instead
+    of 1, …, n; the two versions differ by a term that tends to 0. (4) Suzuki's
+    condition is stated without the additional term ∏_{j ≤ n} (1 - λ_j) of his
+    formulation; this term tends to 0 under either side of the equivalence. He
+    also counts the residue classes backwards from n, which is equivalent
+    because all classes occur, and he considers bounded sets C. Here C is any
+    closed convex set; in dimension at least two this gives the same condition,
+    because the rotations in Corollary 1.2 map balls into themselves.
+    (5) Proposition 4.3 is stated without the assumption c > 0.
+    (6) The formal proof uses limits along ultrafilters instead of
+    subsequences, and direct arguments instead of the theorems of Freudenthal
+    and Hurewicz (real line) and of Gelfond (Thue–Morse sums).
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Claude Opus 5.6 (separate Claude Code subagent session)"
+  notes: >-
+    An AI agent checked the Challenge definitions and statements and this
+    metadata file against the manuscript. It was an instance of the same model
+    that produced the work, launched and briefed by the producing session. It
+    did not review the proofs, which Comparator checks mechanically. It found no
+    false or vacuous statement. Its corrections concerned wording,
+    attributions and the axiom list, and were applied; no formal statement was
+    changed after its review. No line-by-line review by a person is recorded.
+
+alignment:
+  namespace: "HalpernHilbert.Main"
+  statements:
+    - source: "Equation (1.6), recursion for S_n(θ)"
+      lean: "HalpernHilbert.Main.expSum_recursion"
+      module: "HilbertChallenge"
+      status: proved
+    - source: "Theorem 1.1, dimension at least two"
+      lean: "HalpernHilbert.Main.acceptable_iff"
+      module: "HilbertChallenge"
+      status: proved
+      note: "Parameters in [0, 1], not identically zero."
+    - source: "Theorem 1.1, the limit is the fixed point nearest to u"
+      lean: "HalpernHilbert.Main.halpern_converges_nearest"
+      module: "HilbertChallenge"
+      status: proved
+      note: "Valid in Hilbert spaces of every dimension."
+    - source: "Theorem 1.1, the real line"
+      lean: "HalpernHilbert.Main.acceptable_real_iff"
+      module: "HilbertChallenge"
+      status: proved
+      note: "Parameters in (0, 1)."
+    - source: "Corollary 1.2"
+      lean: "HalpernHilbert.Main.acceptable_iff_rotations"
+      module: "HilbertChallenge"
+      status: proved
+      note: "The plane is given by an orthonormal pair."
+    - source: "Proposition 4.1"
+      lean: "HalpernHilbert.Main.known_conditions"
+      module: "HilbertChallenge"
+      status: proved
+    - source: "Proposition 4.2"
+      lean: "HalpernHilbert.Main.suzuki_iff_rational"
+      module: "HilbertChallenge"
+      status: proved
+    - source: "Proposition 4.3, first part"
+      lean: "HalpernHilbert.Main.perturb_expSum"
+      module: "HilbertChallenge"
+      status: proved
+      note: "Averages over the indices 0, …, n."
+    - source: "Proposition 4.3, second part"
+      lean: "HalpernHilbert.Main.perturb_acceptable_iff"
+      module: "HilbertChallenge"
+      status: proved
+    - source: "Corollary 4.4 (i)"
+      lean: "HalpernHilbert.Main.thueMorse_acceptable"
+      module: "HilbertChallenge"
+      status: proved
+    - source: "Corollary 4.4 (iii)"
+      lean: "HalpernHilbert.Main.cosine_not_acceptable"
+      module: "HilbertChallenge"
+      status: proved
+    - source: "Corollary 4.4, last assertion"
+      lean: "HalpernHilbert.Main.cosine_suzuki"
+      module: "HilbertChallenge"
+      status: proved
+      note: "For φ/2π irrational."
+
+acknowledgements: >-
+  Built on Lean 4 and Mathlib. The repository layout and the scripts follow the
+  Palomar template (PalomarRegistry/PalomarTemplate).

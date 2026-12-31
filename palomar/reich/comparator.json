@@ -1,0 +1,29 @@
+{
+  "challenge_module": "ReichChallenge",
+  "solution_module": "ReichSolution",
+  "theorem_names": [
+    "ReichHalpern.Main.halpern_not_smooth",
+    "ReichHalpern.Main.halpern_not_smooth_divergent",
+    "ReichHalpern.Main.not_reichSequence",
+    "ReichHalpern.Main.reich_problem_negative",
+    "ReichHalpern.Main.not_smooth_max_plane",
+    "ReichHalpern.Main.not_smooth_c0",
+    "ReichHalpern.Main.not_smooth_l1",
+    "ReichHalpern.Main.not_smooth_linfty",
+    "ReichHalpern.Main.not_smooth_L1",
+    "ReichHalpern.Main.not_smooth_continuousMap",
+    "ReichHalpern.Main.exists_implicit_path",
+    "ReichHalpern.Main.smooth_tfae",
+    "ReichHalpern.Main.explicitMap_nonexpansive",
+    "ReichHalpern.Main.explicitMap_path",
+    "ReichHalpern.Main.explicitMap_cluster",
+    "ReichHalpern.Main.exists_renorm",
+    "ReichHalpern.Main.exists_good_parameters"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

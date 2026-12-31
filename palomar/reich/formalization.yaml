@@ -1,0 +1,298 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "A negative answer to a problem of Reich on the Halpern iteration"
+  description: >-
+    S. Reich asked in 1983 whether every Banach space X admits a sequence
+    (λ_n) of parameters such that the Halpern iteration
+    x_{n+1} = λ_n u + (1 - λ_n) T x_n converges to a fixed point of T for every
+    nonexpansive self-map T of a weakly compact convex set C ⊆ X with the fixed
+    point property. This formalization proves that the answer is negative,
+    also if parameters equal to 0 or 1 are allowed. If the norm of X is not Gateaux differentiable at some
+    nonzero point, then for every sequence (λ_n) in [0, 1] there are a compact
+    convex set of dimension at most two and a nonexpansive self-map of it for
+    which the iteration does not converge to a fixed point; if λ_n → 0 and
+    Σ λ_n = ∞, the map can be chosen so that the iteration has no limit for any
+    starting point, although x_n - T x_n → 0. This applies to the plane with the
+    maximum norm, c_0, ℓ_1, ℓ_∞, L_1[0,1], and C(K) for K compact Hausdorff with
+    at least two points. For compact convex sets the result is a
+    characterization valid in every real normed space: some sequence in [0, 1]
+    works for all nonexpansive self-maps of compact convex sets if and only if
+    the norm is Gateaux differentiable at every nonzero point, and then
+    λ_n = 1/(n+2) works; the same condition characterizes convergence of the
+    implicit path z_t = t u + (1 - t) T z_t as t → 0. The formalization also
+    contains one explicit nonexpansive map of the square with the maximum norm
+    for which the iteration diverges for all λ_n = (n+2)^(-a), 0 < a ≤ 1, with
+    its set of cluster points; a renorming theorem showing that arbitrarily
+    small changes of the norm destroy the property in dimension at least two; and the fact that for a
+    single map of a compact convex set suitable parameters always exist.
+  authors:
+    - "Bogdan Dumitru"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Bogdan Dumitru"
+
+classification:
+  arxiv: [math.FA]
+  msc2020: ["47H09", "47H10", "47J26", "46B20"]
+
+sources:
+  - title: "A negative answer to a problem of Reich on the Halpern iteration"
+    authors:
+      - "Bogdan Dumitru"
+    type: paper
+    location: "Unpublished manuscript, December 2026"
+    relationship: formalizes
+    note: >-
+      Unrefereed manuscript by the author of this formalization, not publicly
+      available at the time of this commit, so it cannot be consulted
+      independently. The Challenge file states the results in full. Theorem
+      numbers in the Lean files refer to this manuscript.
+    author_endorsement: participated
+  - title: "Some problems and results in fixed point theory"
+    authors:
+      - "Simeon Reich"
+    type: paper
+    location: "Topological Methods in Nonlinear Functional Analysis (Toronto, 1982), Contemp. Math. 21, Amer. Math. Soc., 1983, 179–187"
+    relationship: background
+    note: >-
+      Source of the problem (Problem 6). The original was not consulted; the
+      problem is used in the wording quoted by Kohlenbach and Leuştean. It is
+      different from Reich's fixed point problem for multivalued contractions.
+  - title: "Effective metastability of Halpern iterates in CAT(0) spaces"
+    authors:
+      - "Ulrich Kohlenbach"
+      - "Laurenţiu Leuştean"
+    id: "doi:10.1016/j.aim.2012.06.028"
+    type: paper
+    location: "Adv. Math. 231 (2012), 2526–2556; arXiv:1107.3215"
+    relationship: background
+    note: "Quotes Reich's problem and describes it as open in its full generality."
+  - title: "Fixed points of nonexpanding maps"
+    authors:
+      - "Benjamin Halpern"
+    id: "doi:10.1090/S0002-9904-1967-11864-0"
+    type: paper
+    location: "Bull. Amer. Math. Soc. 73 (1967), 957–961"
+    relationship: background
+    note: "Introduced the iteration and proved that λ_n → 0 and ∏ (1 - λ_n) = 0 are necessary in Hilbert spaces; the second condition means Σ λ_n = ∞ if all λ_n < 1. Cited as described by Suzuki; the original was not consulted."
+  - title: "Reich's problem concerning Halpern's convergence"
+    authors:
+      - "Tomonari Suzuki"
+    id: "doi:10.1007/s00013-009-2945-4"
+    type: paper
+    location: "Arch. Math. (Basel) 92 (2009), 602–613"
+    relationship: background
+    note: "Shows by examples that λ_n → 0 and Σ λ_n = ∞ are not sufficient. The present result excludes every sequence, not only sequences without a regularity condition."
+  - title: "Strong convergence theorems for resolvents of accretive operators in Banach spaces"
+    authors:
+      - "Simeon Reich"
+    id: "doi:10.1016/0022-247X(80)90323-6"
+    type: paper
+    location: "J. Math. Anal. Appl. 75 (1980), 287–292"
+    relationship: background
+    note: "Positive results in uniformly smooth spaces, including convergence of the implicit path. Cited from later papers; the original was not consulted."
+  - title: "Iterative algorithms for nonlinear operators"
+    authors:
+      - "Hong-Kun Xu"
+    id: "doi:10.1112/S0024610702003332"
+    type: paper
+    location: "J. London Math. Soc. (2) 66 (2002), 240–256"
+    relationship: background
+    note: "Convergence in uniformly smooth spaces when λ_n → 0, Σ λ_n = ∞ and λ_n/λ_{n+1} → 1. In finite dimensions this contains the implication from smoothness to convergence for λ_n = 1/(n+2) in Corollary 1.3. Cited from later papers; the original was not consulted."
+  - title: "Fixed points of contractions approximating 1-Lipschitz maps"
+    authors:
+      - "Maxime Zavidovique"
+    id: "arXiv:1903.05389"
+    type: paper
+    location: "Graduate J. Math. 4 (2019), 56–61"
+    relationship: background
+    note: "Proves convergence of the implicit path on compact convex sets for smooth norms, one implication of Corollary 1.3, and gives an explicit nonexpansive map in the plane with the ℓ_1 norm whose implicit path diverges."
+  - title: "A zero-sum stochastic game with compact action sets and no asymptotic value"
+    authors:
+      - "Guillaume Vigeral"
+    id: "doi:10.1007/s13235-013-0073-z"
+    type: paper
+    location: "Dyn. Games Appl. 3 (2013), 172–186; arXiv:1301.4540"
+    relationship: background
+    note: "The divergent n-stage values of this game can be read as a Halpern iteration with λ_n = 1/(n+2) for a nonexpansive map in a space with the maximum norm. This is earlier divergence for particular parameters in one norm; the connection with Reich's problem is made in the manuscript."
+  - title: "Evolution equations in discrete and continuous time for nonexpansive operators in Banach spaces"
+    authors:
+      - "Guillaume Vigeral"
+    id: "doi:10.1051/cocv/2009026"
+    type: paper
+    location: "ESAIM Control Optim. Calc. Var. 16 (2010), 809–832; arXiv:0904.2342"
+    relationship: background
+    note: "By Proposition 4.20 (arXiv version 1), the iteration obtained from Vigeral's game also diverges whenever λ_n → 0 and 1/λ_{n+1} - 1/λ_n → 0. This covers λ_n = (n+2)^(-a) for 0 < a < 1, so divergence of one map for all exponents in Proposition 1.4 was known in kind; the explicit formula and the set of cluster points are what the manuscript adds."
+
+related_formalizations:
+  - id: "arXiv:2602.17064"
+    relationship: independent
+    note: >-
+      Y. Bai, Y. Li, J. Yu and J. Liang, Formalization of Two Fixed-Point
+      Algorithms in Hilbert Spaces (2026), with code at
+      https://github.com/TTony2019/fixed-point-iterations-in-lean. A Lean 4
+      formalization of convergence of the Krasnosel'skii–Mann and Halpern
+      iterations in real Hilbert spaces. No code is shared; the present results
+      concern general normed spaces and divergence.
+
+status:
+  scope: >-
+    Formalized: Theorem 1.1 (both parts), Corollary 1.2 with all listed spaces
+    and the negative answer to Reich's problem, Corollary 1.3 in every real
+    normed space, Proposition 1.4, Proposition 5.1 and Proposition 5.2 of the
+    manuscript. The library also proves Proposition 3.1, the version of
+    Proposition 1.4 for a general norm that is not smooth
+    (ReichHalpern.sinMap_path, sinMap_path_diverges, sinMap_cluster); it is not
+    advertised in the Challenge. Remark 4.4, on parameters equal to 0 or 1, is
+    contained in the statements for Theorem 1.1 and Corollary 1.2. Not
+    formalized: the literature comparisons.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: ["Claude Opus 5.6"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Coding agent with shell and web access. It found the counterexamples and
+        proofs, searched the literature, wrote the Lean formalization (first on
+        Lean 4.33.1, then ported to 4.37.1 and the module system), the first
+        draft of the manuscript, and this submission package.
+      cost:
+        wall_time: "about one day, including the companion submission in this repository"
+        spend_usd: "not tracked"
+        hardware: "local Linux machine for Lean builds; model via API"
+      prompting_notes: >-
+        Interactive session. The author supplied Reich's problem, chose the
+        directions to pursue, supplied Suzuki's 2009 paper, and asked for the
+        manuscript, the formalization and this package.
+  spend_usd: "not tracked"
+  notes: >-
+    The counterexamples, the proofs, the Lean code and the first draft of the
+    manuscript were produced with the AI assistant Claude at the direction of
+    the author, who is responsible for the work. The proofs are checked
+    mechanically by lake build and lake comparator (Lean kernel, con-ron and
+    nanoda).
+
+fidelity:
+  divergences: >-
+    (1) The anchor. The quotation of Reich's problem does not say whether the
+    anchor u is the starting point or an arbitrary point of C. ReichSequence
+    asks for convergence only when the iteration starts at its anchor, x_0 = u.
+    This is the weaker requirement, so its failure gives the negative answer for
+    both readings. (2) The manuscript states Theorem 1.1 and Corollary 1.2 for
+    parameters in (0, 1) and treats the values 0 and 1 in Remark 4.4. The formal
+    statements cover [0, 1], the range used by Kohlenbach and Leuştean. (3) The manuscript treats
+    maps T : C → C. In Lean, T is a function on the whole space that maps C into
+    C and is nonexpansive on C; in the counterexamples it is nonexpansive on the
+    whole space. (4) Reich's problem is stated for Banach spaces. The negative
+    results are proved for every real normed space, and reich_problem_negative
+    refers to complete spaces in the lowest universe. (5) Corollary 1.3 concerns
+    norm-compact convex sets, while Reich's problem concerns weakly compact sets
+    with the fixed point property. The two classes agree in finite dimensions.
+    (6) Proposition 1.4 is split into three theorems, and its part (b) is proved
+    for every starting point in the plane.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Claude Opus 5.6 (separate Claude Code subagent session)"
+  notes: >-
+    An AI agent checked the Challenge definitions and statements and this
+    metadata file against the manuscript. It was an instance of the same model
+    that produced the work, launched and briefed by the producing session. It
+    did not review the proofs, which Comparator checks mechanically. It found no
+    false or vacuous statement. Two changes were made to the statements after
+    its review: ReichSequence now starts the iteration at its anchor, as it
+    recommended, and the theorems excluding every sequence were extended from
+    (0, 1) to [0, 1]. The revised statements were not reviewed again by a
+    separate agent. No line-by-line review by a person is recorded.
+
+alignment:
+  namespace: "ReichHalpern.Main"
+  statements:
+    - source: "Theorem 1.1, first part"
+      lean: "ReichHalpern.Main.halpern_not_smooth"
+      module: "ReichChallenge"
+      status: proved
+      note: "For every sequence in [0, 1], which includes Remark 4.4; the iteration starts at the anchor."
+    - source: "Theorem 1.1, second part"
+      lean: "ReichHalpern.Main.halpern_not_smooth_divergent"
+      module: "ReichChallenge"
+      status: proved
+      note: "Under λ_n → 0 and Σ λ_n = ∞; no limit for any starting point in C, and ‖x_n - T x_n‖ → 0."
+    - source: "Corollary 1.2"
+      lean: "ReichHalpern.Main.not_reichSequence"
+      module: "ReichChallenge"
+      status: proved
+      note: "Stated for every real normed space that is not smooth."
+    - source: "Corollary 1.2, the answer to Reich's problem"
+      lean: "ReichHalpern.Main.reich_problem_negative"
+      module: "ReichChallenge"
+      status: proved
+      note: "Negation of the statement that every real Banach space admits a suitable sequence in [0, 1]."
+    - source: "Corollary 1.2, the plane with the maximum norm"
+      lean: "ReichHalpern.Main.not_smooth_max_plane"
+      module: "ReichChallenge"
+      status: proved
+    - source: "Corollary 1.2, c_0"
+      lean: "ReichHalpern.Main.not_smooth_c0"
+      module: "ReichChallenge"
+      status: proved
+    - source: "Corollary 1.2, ℓ_1"
+      lean: "ReichHalpern.Main.not_smooth_l1"
+      module: "ReichChallenge"
+      status: proved
+    - source: "Corollary 1.2, ℓ_∞"
+      lean: "ReichHalpern.Main.not_smooth_linfty"
+      module: "ReichChallenge"
+      status: proved
+    - source: "Corollary 1.2, L_1[0, 1]"
+      lean: "ReichHalpern.Main.not_smooth_L1"
+      module: "ReichChallenge"
+      status: proved
+    - source: "Corollary 1.2, C(K)"
+      lean: "ReichHalpern.Main.not_smooth_continuousMap"
+      module: "ReichChallenge"
+      status: proved
+      note: "K compact Hausdorff with at least two points."
+    - source: "No numbered result: existence of the implicit path"
+      lean: "ReichHalpern.Main.exists_implicit_path"
+      module: "ReichChallenge"
+      status: proved
+      note: "Banach's contraction principle; shows that the hypotheses on the path in Corollary 1.3 and Proposition 1.4 can be satisfied."
+    - source: "Corollary 1.3"
+      lean: "ReichHalpern.Main.smooth_tfae"
+      module: "ReichChallenge"
+      status: proved
+      note: "Equivalence of (i)–(iv) in every real normed space; condition (iii) allows parameters in [0, 1]."
+    - source: "Proposition 1.4, first assertion"
+      lean: "ReichHalpern.Main.explicitMap_nonexpansive"
+      module: "ReichChallenge"
+      status: proved
+    - source: "Proposition 1.4 (a)"
+      lean: "ReichHalpern.Main.explicitMap_path"
+      module: "ReichChallenge"
+      status: proved
+    - source: "Proposition 1.4 (b)"
+      lean: "ReichHalpern.Main.explicitMap_cluster"
+      module: "ReichChallenge"
+      status: proved
+      note: "Proved for every starting point in the plane."
+    - source: "Proposition 5.1"
+      lean: "ReichHalpern.Main.exists_renorm"
+      module: "ReichChallenge"
+      status: proved
+      note: "The new norm is given as a normed space F with a linear isomorphism from E."
+    - source: "Proposition 5.2"
+      lean: "ReichHalpern.Main.exists_good_parameters"
+      module: "ReichChallenge"
+      status: proved
+
+acknowledgements: >-
+  Built on Lean 4 and Mathlib. The repository layout and the scripts follow the
+  Palomar template (PalomarRegistry/PalomarTemplate).

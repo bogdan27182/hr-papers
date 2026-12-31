@@ -1,0 +1,24 @@
+{
+  "challenge_module": "HilbertChallenge",
+  "solution_module": "HilbertSolution",
+  "theorem_names": [
+    "HalpernHilbert.Main.expSum_recursion",
+    "HalpernHilbert.Main.acceptable_iff",
+    "HalpernHilbert.Main.halpern_converges_nearest",
+    "HalpernHilbert.Main.acceptable_real_iff",
+    "HalpernHilbert.Main.acceptable_iff_rotations",
+    "HalpernHilbert.Main.known_conditions",
+    "HalpernHilbert.Main.suzuki_iff_rational",
+    "HalpernHilbert.Main.perturb_expSum",
+    "HalpernHilbert.Main.perturb_acceptable_iff",
+    "HalpernHilbert.Main.thueMorse_acceptable",
+    "HalpernHilbert.Main.cosine_not_acceptable",
+    "HalpernHilbert.Main.cosine_suzuki"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
